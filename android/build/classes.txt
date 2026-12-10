@@ -1,0 +1,3 @@
+/home/vibecoderco/workspace/deri1611/billingnet/android/build/classes/id/vibecoder/billingnet/MainActivity$1.class
+/home/vibecoderco/workspace/deri1611/billingnet/android/build/classes/id/vibecoder/billingnet/MainActivity$2.class
+/home/vibecoderco/workspace/deri1611/billingnet/android/build/classes/id/vibecoder/billingnet/MainActivity.class

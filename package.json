@@ -1,0 +1,19 @@
+{
+  "name": "billingnet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BillingNet — manajemen billing & operasional ISP: pelanggan, layanan, tagihan, keuangan, ticketing, Mikrotik/OLT, peta, inventaris, HR, dan integrasi pembayaran/pesan.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.9.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.16",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.3"
+  }
+}
